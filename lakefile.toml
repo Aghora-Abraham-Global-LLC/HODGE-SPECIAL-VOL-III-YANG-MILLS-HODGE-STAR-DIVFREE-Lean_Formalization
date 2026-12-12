@@ -1,0 +1,10 @@
+name = "HodgeVol3"
+defaultTargets = ["HodgeVol3", "hodge_vol3_audit"]
+
+[[lean_lib]]
+name = "HodgeVol3"
+
+[[lean_exe]]
+name = "hodge_vol3_audit"
+root = "HodgeVol3Audit"
+supportInterpreter = true
